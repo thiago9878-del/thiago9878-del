@@ -60,7 +60,7 @@
 ¡Siempre abierto a charlar sobre tecnología, colaborar en proyectos o simplemente conectar!
 
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:thiagorojas9878@gmail.com)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/thiago_rojsa90)
+[![Instagram Badge](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/thiago_rojas90)
 
 ---
 ⚙️ *Este perfil está en constante actualización mientras sigo aprendiendo.*
